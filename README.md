@@ -214,7 +214,7 @@ print("5. Total CSK wins:", len(csk))
 
   Thus , the Exploratory Data Analysis (EDA) on the IPL matches dataset and derive insights about matches per season, winning teams, toss decisions, and top venues is executed successfully.
 
-### Output:
+
 
 1. <img width="281" height="332" alt="image" src="https://github.com/user-attachments/assets/baa5c51e-6b03-4c4c-a172-882f8b62c966" />
 
