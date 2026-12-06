@@ -195,18 +195,20 @@ print("5. Total CSK wins:", len(csk))
 ```
 
 ### Output:
+
 1. <img width="281" height="332" alt="image" src="https://github.com/user-attachments/assets/baa5c51e-6b03-4c4c-a172-882f8b62c966" />
+
 2. <img width="155" height="251" alt="image" src="https://github.com/user-attachments/assets/bf50bf51-b2f6-4932-a612-5bdb7ef034af" />
+
 3. <img width="850" height="606" alt="image" src="https://github.com/user-attachments/assets/831b7cf6-dbf8-498c-9948-fd2e3897eadd" />
+
 4. <img width="540" height="468" alt="image" src="https://github.com/user-attachments/assets/203544f5-a325-442d-b0ba-bc0c3e7702d5" />
+
 5.<img width="1117" height="468" alt="image" src="https://github.com/user-attachments/assets/6e6e521c-b978-48d8-ac78-4a38c0cb23bf" />
+
 6.<img width="549" height="197" alt="image" src="https://github.com/user-attachments/assets/b78a4c17-5c27-4157-8c44-9ea90fc62112" />
+
 7. <img width="566" height="294" alt="image" src="https://github.com/user-attachments/assets/2e69d9f0-0348-4f04-88c2-6f4994b49292" />
-
-
-
-
-
 
 ### Result:
 
